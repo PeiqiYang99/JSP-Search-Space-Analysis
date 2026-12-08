@@ -57,8 +57,7 @@ operation sequence, operations numbered 1…n·m job by job). It is part of the 
 
 | Sizes | Combinations |
 |---|---|
-| 2×3, 2×4, 2×5, 3×2, 3×3, 4×2 | all six |
-| 5×2 (113,400 solutions) | ope-swp, ope-rev |
+| 2×3, 2×4, 2×5, 3×2, 3×3, 4×2, 5×2| all six |
 
 All seven sizes are reported in Table 3.
 
