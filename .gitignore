@@ -1,0 +1,6 @@
+# outputs of re-runs
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

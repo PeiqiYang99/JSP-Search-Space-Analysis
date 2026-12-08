@@ -1,0 +1,6 @@
+# Versions used for the curation checks (Python 3.12.3). The original experiments were run with
+# Python 3.12; any recent version of these packages is expected to work.
+networkx==2.8.8
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.6.3   # the plotting scripts use boxplot(labels=...), deprecated in matplotlib >= 3.9
